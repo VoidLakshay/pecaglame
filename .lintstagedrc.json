@@ -1,0 +1,4 @@
+{
+    "*.{js,css,json,md,yml,blade.php}": "prettier --write",
+    "*.php": "vendor/bin/pint"
+}
